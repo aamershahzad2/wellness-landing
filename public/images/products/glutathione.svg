@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#f2ecff"/><stop offset="1" stop-color="#cdbdf5"/></radialGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity=".15"/><stop offset=".8" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
+<linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#8f6ff0"/><stop offset=".45" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#8f6ff0"/></linearGradient>
+<filter id="sh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<ellipse cx="400" cy="680" rx="150" ry="22" fill="#000" opacity=".18" filter="url(#sh)"/>
+<rect x="300" y="250" width="200" height="430" rx="36" fill="#a68bf5" opacity=".25"/>
+<rect x="300" y="380" width="200" height="300" rx="36" fill="#a68bf5" opacity=".55"/>
+<rect x="300" y="250" width="200" height="430" rx="36" fill="url(#glass)" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+<rect x="340" y="215" width="120" height="45" rx="8" fill="#e8e8e8"/>
+<rect x="325" y="140" width="150" height="85" rx="14" fill="url(#cap)"/>
+<rect x="312" y="420" width="176" height="170" rx="10" fill="#fff"/>
+<text x="400" y="480" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#1d1a19">Glutathione</text>
+<text x="400" y="515" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" text-anchor="middle" fill="#6b6563">Antioxidant</text>
+<rect x="340" y="545" width="120" height="6" rx="3" fill="#8f6ff0" opacity=".8"/>
+<rect x="315" y="270" width="18" height="380" rx="9" fill="#fff" opacity=".45"/>
+</svg>

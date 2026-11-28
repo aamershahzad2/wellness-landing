@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fdecea"/><stop offset="1" stop-color="#fba69e"/></radialGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#2b2726"/><stop offset=".3" stop-color="#fff" stop-opacity=".25"/><stop offset=".55" stop-color="#2b2726"/><stop offset="1" stop-color="#2b2726" stop-opacity=".85"/></linearGradient>
+<filter id="sh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<ellipse cx="400" cy="690" rx="190" ry="24" fill="#000" opacity=".18" filter="url(#sh)"/>
+<rect x="270" y="260" width="260" height="430" rx="48" fill="#2b2726"/>
+<rect x="270" y="260" width="260" height="430" rx="48" fill="url(#b)"/>
+<rect x="300" y="160" width="200" height="115" rx="18" fill="#f4f1ef"/>
+<rect x="312" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="333" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="354" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="375" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="396" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="417" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="438" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="459" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/><rect x="480" y="172" width="8" height="92" rx="4" fill="#000" opacity=".08"/>
+<rect x="290" y="390" width="220" height="190" rx="14" fill="#fff"/>
+<text x="400" y="460" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#1d1a19">Finasteride</text>
+<text x="400" y="498" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" text-anchor="middle" fill="#6b6563">Hair Growth · 1mg</text>
+<rect x="330" y="530" width="140" height="6" rx="3" fill="#2b2726"/>
+<rect x="290" y="290" width="20" height="370" rx="10" fill="#fff" opacity=".3"/>
+</svg>
